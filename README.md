@@ -80,8 +80,3 @@ We may update this Privacy Policy from time to time.
 
 Any changes will be posted on this page with an updated **"Last updated"** date.
 
-## Contact Us
-
-If you have questions about this Privacy Policy or the App's privacy practices, please contact us at:
-
-**Email:** YOUR_EMAIL@example.com
